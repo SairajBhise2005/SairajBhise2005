@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="ARJUNA telemetry: 421M to 11M parameters, 6.2 ms per decision, 98.65% skill accuracy, 0 unsafe decisions in 152 danger scenes, safety stop at 0.34 m" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<style>
+.m{fill:#8b949e}.t{fill:#e6edf3}.a{fill:#5BC0DE}.b{font-weight:700}.w{fill:#f85149}
+.l{animation:reveal 12s both infinite}
+@keyframes reveal{0%{opacity:0}4%{opacity:1}92%{opacity:1}100%{opacity:0}}
+.cur{animation:blink 1.2s steps(1) infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+.arc{fill:none;stroke:#5BC0DE;stroke-width:1.5;opacity:.1;animation:arc 3s infinite}
+@keyframes arc{0%{opacity:.1}30%{opacity:.6}60%{opacity:.1}100%{opacity:.1}}
+.walk{animation:walk 4s ease-in-out infinite alternate}
+@keyframes walk{from{transform:translate(-40px,0)}to{transform:translate(40px,-10px)}}
+.ap{opacity:0;animation:appear 12s infinite}
+@keyframes appear{0%,55%{opacity:0}60%,90%{opacity:1}95%,100%{opacity:0}}
+.fill{transform-box:fill-box;transform-origin:left center;animation:shrink 12s infinite}
+@keyframes shrink{0%,35%{transform:scaleX(1)}60%,92%{transform:scaleX(.026)}100%{transform:scaleX(1)}}
+.o1{animation:o1 12s infinite}
+@keyframes o1{0%,30%{opacity:1}55%,92%{opacity:0}100%{opacity:1}}
+.o2{opacity:0;animation:o2 12s infinite}
+@keyframes o2{0%,55%{opacity:0}62%,92%{opacity:1}100%{opacity:0}}
+</style>
+<defs><clipPath id="c"><rect x="520" y="52" width="352" height="196" rx="8"/></clipPath></defs>
+<rect x=".5" y=".5" width="899" height="339" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="22" cy="18" r="5" class="m"/><circle cx="42" cy="18" r="5" class="m"/><circle cx="62" cy="18" r="5" class="m"/>
+<text x="84" y="23" font-size="13" class="m">arjuna@jetson-nano:~$ ./follow --person</text>
+<g font-size="15" xml:space="preserve">
+<text class="l t" x="28" y="70" style="animation-delay:0s"><tspan class="a b">$</tspan> arjuna --model bert-mini --runtime tensorrt</text>
+<text class="l t" x="28" y="96" style="animation-delay:.5s"><tspan class="m">model     </tspan>421M → 11M params</text>
+<text class="l t" x="28" y="122" style="animation-delay:1s"><tspan class="m">latency   </tspan><tspan class="a b">6.2 ms</tspan> per decision</text>
+<text class="l t" x="28" y="148" style="animation-delay:1.5s"><tspan class="m">skills    </tspan><tspan class="a b">98.65%</tspan> accuracy</text>
+<text class="l t" x="28" y="174" style="animation-delay:2s"><tspan class="m">danger    </tspan><tspan class="a b">0</tspan> unsafe decisions in 152 scenes</text>
+<text class="l t" x="28" y="200" style="animation-delay:2.5s"><tspan class="m">safety    </tspan><tspan class="w b">STOP at 0.34 m</tspan><tspan class="w"> when model was wrong</tspan></text>
+</g>
+<rect class="cur a" x="28" y="214" width="9" height="16"/>
+<rect x="520" y="52" width="352" height="196" rx="8" fill="#0d1117" stroke="#30363d"/>
+<g clip-path="url(#c)">
+<path class="arc" d="M646 226A50 50 0 0 1 746 226" style="animation-delay:0s"/>
+<path class="arc" d="M606 226A90 90 0 0 1 786 226" style="animation-delay:.4s"/>
+<path class="arc" d="M566 226A130 130 0 0 1 826 226" style="animation-delay:.8s"/>
+<g class="ap"><circle cx="696" cy="226" r="26" fill="none" stroke="#f85149" stroke-width="2"/>
+<rect x="687" y="187" width="18" height="18" fill="#f85149"/>
+<text x="696" y="178" text-anchor="middle" font-size="13" class="w b">STOP 0.34 m</text></g>
+<g class="walk"><circle cx="696" cy="120" r="7" fill="#3fb950"/><text x="708" y="124" font-size="11" class="m">person</text></g>
+</g>
+<rect x="689" y="219" width="14" height="14" rx="3" class="a"/>
+<text x="696" y="268" text-anchor="middle" font-size="11" class="m">illustration, not live data</text>
+<text x="28" y="292" font-size="12" class="m">parameters</text>
+<rect x="28" y="302" width="844" height="14" rx="7" fill="#30363d"/>
+<rect class="fill a" x="28" y="302" width="844" height="14" rx="7"/>
+<text class="o1 t" x="872" y="292" text-anchor="end" font-size="12">421M</text>
+<text class="o2 t" x="872" y="292" text-anchor="end" font-size="12" opacity="0">11M</text>
+</svg>
